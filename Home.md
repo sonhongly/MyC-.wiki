@@ -8,7 +8,7 @@ Welcome to the MyC- wiki!
 ### Example of declaration of a default constructor:
 #### class Cube {
 ##### public:
-###### Cube(): length(0) {};
+###### Cube(): length_(0) {};
 ##### private:
 ###### float length_;
 #### };
