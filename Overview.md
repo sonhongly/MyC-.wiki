@@ -1,7 +1,5 @@
 Welcome to the MyC- wiki!
-
-# C++ Notes
-## 1. Constructor 
+# 1. Constructor 
 >
 When an object of the class is defined, the compiler will invoke the default constructor implicitly to construct its object of the class type.
 There are two types of constructors in C++: **default constructor** and **custom constructor**.
