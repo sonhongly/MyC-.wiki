@@ -6,13 +6,12 @@ There are two types of constructors in C++: **default constructor** and **custom
 ## 1.1 Default constructor
 It is the special member function of the class with no return type and no parameters which is implemented to construct its object.
 Example of declaration of a default constructor:
-> class Cube {
-> > public:
-> > > Cube(): length_(0) {}
-> > private:
-> > > float length_;
-> };
-
+> ###### class Cube {
+> > ###### public:
+> > > ###### Cube(): length_(0) {}; // default constructor
+> > ###### private:
+> > > ###### float length_;
+> ###### };
 ## 1.2 Custom constructor
 Like the default constructor, it is a special member function with no return type, but it has one or more parameters.
 The custom constructor is also called a parameter constructor.
