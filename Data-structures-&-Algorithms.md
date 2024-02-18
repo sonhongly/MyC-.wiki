@@ -3,4 +3,4 @@ This notation gives the tight upper bound of the given function. Generally, it i
 
 Example: if f(n) = n^4 + 100n^2 + 10n + 50, then g(n) = n^4. This means g(n) gives the maximum rate of growth for f(n) at larger values of n.
 
-file:///home/sonlh/Pictures/Screenshots/Screenshot%20from%202024-02-18%2017-26-09.png
+![image](https://github.com/sonhongly/MyC-/assets/74746181/302369f2-0606-4452-a624-ceb85f365c41)
