@@ -10,6 +10,7 @@ Example of declaration of a default constructor:
     class Cube { 
       public:
         Cube();
+
       private:
         float length_;
     }
@@ -22,6 +23,7 @@ The custom constructor is also called a parameter constructor.
       public:
         Cube();
         Cube(float l): length(l) {}; // custom constructor
+
       private:
         float length_;
     }
