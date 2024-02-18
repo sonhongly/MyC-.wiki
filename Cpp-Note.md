@@ -7,24 +7,25 @@ There are two types of constructors in C++: **default constructor** and **custom
 It is the special member function of the class with no return type and no parameters which is implemented to construct its object.
 Example of declaration of a default constructor:
 
-> ###### class Cube {
-> > ###### public:
-> > > ###### Cube(): length_(0) {}; // default constructor
-> > ###### private:
-> > > ###### float length_;
-> ###### };
+    class Cube { 
+      public:
+        Cube();
+      private:
+        float length_;
+    }
 
 ## 1.2 Custom constructor
 Like the default constructor, it is a special member function with no return type, but it has one or more parameters.
 The custom constructor is also called a parameter constructor.
-Example of a custom constructor:
-> ###### class Cube {
-> > ###### public:
-> > > ###### Cube(): length_(0) {}; // default constructor
-> > > ###### Cube(float l) : length_(l) {}; // custom constructor or parameterize constructor
-> > ###### private:
-> > > ###### float length_;
-> ###### };
+    
+    class Cube {
+      public:
+        Cube();
+        Cube(float l): length(l) {}; // custom constructor
+      private:
+        float length_;
+    }
+
 # 2. Copy constructor
 A copy constructor is a special member function that exists to make a copy of an existing object.
 ![Screenshot from 2024-01-14 17-39-41](https://github.com/sonhongly/MyC-/assets/74746181/63092404-4eda-43fa-9788-60663c69f61a)
